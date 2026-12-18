@@ -36,7 +36,7 @@ MIN_SAFETY_STOCK_DAYS: int = 0
 MAX_SAFETY_STOCK_DAYS: int = 30
 
 # Groq model configuration
-DEFAULT_GROQ_MODEL: str = "llama-3.3-70b-versatile"
+DEFAULT_GROQ_MODEL: str = "openai/gpt-oss-20b"
 SUPPORTED_GROQ_MODELS: list[str] = [
     "llama-3.3-70b-versatile",
     "llama-3.1-8b-instant",
