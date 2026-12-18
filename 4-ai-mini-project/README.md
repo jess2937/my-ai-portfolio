@@ -1,7 +1,7 @@
 # Inventory Reorder Advisor (AI-13)
 
-> **Live Application Link:** `[Placeholder — Add your Streamlit Community Cloud URL after deployment]`  
-> **GitHub Repository Link:** `[Placeholder — Add your GitHub repository URL]`
+> **Live Application Link:** `https://my-ai-portfolio-cjnfjjf43dc4quxj6qc4au.streamlit.app/`  
+> **GitHub Repository Link:** `https://github.com/jess2937/my-ai-portfolio`
 
 ---
 
