@@ -36,11 +36,10 @@ MIN_SAFETY_STOCK_DAYS: int = 0
 MAX_SAFETY_STOCK_DAYS: int = 30
 
 # Groq model configuration
-DEFAULT_GROQ_MODEL: str = "openai/gpt-oss-20b"
+DEFAULT_GROQ_MODEL: str = "openai/gpt-oss-120b"
 SUPPORTED_GROQ_MODELS: list[str] = [
     "openai/gpt-oss-120b",
-    "openai/gpt-oss-20b",
-    "qwen/qwen3.8-27b"
+    "llama-3.1-8b-instant",
 ]
 
 # Glassmorphism UI palette

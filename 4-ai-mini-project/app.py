@@ -1,4 +1,4 @@
-"""Inventory Reorder Advisor (AI-13) — Rich iOS 26 Liquid Glass UI."""
+﻿"""Inventory Reorder Advisor (AI-13) — Rich iOS 26 Liquid Glass UI."""
 
 from __future__ import annotations
 
@@ -178,14 +178,14 @@ def render_controls() -> None:
             "Load sample CSV",
             key="btn_load_sample_csv",
             type="primary",
-            use_container_width=True,
+            width="stretch",
             on_click=_on_load_sample_csv,
         )
         st.button(
             "Reset app",
             key="btn_reset_app",
             type="secondary",
-            use_container_width=True,
+            width="stretch",
             on_click=_on_reset_app,
         )
         analysis: InventoryAnalysis | None = st.session_state.get("analysis")
@@ -256,7 +256,7 @@ def _render_validation_alerts(analysis: InventoryAnalysis) -> None:
             with st.expander(f"Inspect {len(val.row_issues)} flagged data row(s)"):
                 st.dataframe(
                     pd.DataFrame(val.row_issues),
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True,
                 )
 
@@ -329,7 +329,7 @@ def _render_overview_tab(analysis: InventoryAnalysis | None) -> None:
         with st.container(border=True):
             st.plotly_chart(
                 chart_urgency_donut(analysis.calculated_df),
-                use_container_width=True,
+                width="stretch",
                 theme=None,
                 config={"displayModeBar": False},
                 key="chart_overview_donut",
@@ -341,7 +341,7 @@ def _render_overview_tab(analysis: InventoryAnalysis | None) -> None:
             else:
                 st.plotly_chart(
                     chart_supplier_reorder_cost(analysis.calculated_df),
-                    use_container_width=True,
+                    width="stretch",
                     theme=None,
                     config={"displayModeBar": False},
                     key="chart_overview_cost",
@@ -355,7 +355,7 @@ def _render_overview_tab(analysis: InventoryAnalysis | None) -> None:
         else:
             st.plotly_chart(
                 chart_urgent_days_vs_lead(analysis.calculated_df),
-                use_container_width=True,
+                width="stretch",
                 theme=None,
                 config={"displayModeBar": False},
                 key="chart_overview_urgent",
@@ -521,7 +521,7 @@ def _render_ai_emails_tab(analysis: InventoryAnalysis | None) -> None:
             "Generate purchase emails and summary",
             key="btn_generate_ai_all",
             type="primary",
-            use_container_width=True,
+            width="stretch",
         ):
             advisor = GroqInventoryAdvisor(model_name=st.session_state["selected_model"])
             progress = st.progress(0.0, text="Generating priority summary...")
@@ -561,7 +561,7 @@ def _render_ai_emails_tab(analysis: InventoryAnalysis | None) -> None:
             "Use template emails instead",
             key="btn_use_template_emails",
             type="secondary",
-            use_container_width=True,
+            width="stretch",
         ):
             fallback_text = build_deterministic_priority_fallback(
                 analysis.kpis, supplier_groups, top_urgent_items
@@ -635,7 +635,7 @@ def _render_ai_emails_tab(analysis: InventoryAnalysis | None) -> None:
                 if st.button(
                     "Regenerate",
                     key=f"btn_regen_{idx}_{safe_slug}",
-                    use_container_width=True,
+                    width="stretch",
                 ):
                     advisor = GroqInventoryAdvisor(model_name=st.session_state["selected_model"])
                     other_skus = {
@@ -661,7 +661,7 @@ def _render_ai_emails_tab(analysis: InventoryAnalysis | None) -> None:
                     file_name=f"purchase_request_{safe_slug}.txt",
                     mime="text/plain",
                     key=f"btn_dl_txt_{idx}_{safe_slug}",
-                    use_container_width=True,
+                    width="stretch",
                 )
             with c_c:
                 st.checkbox(
@@ -697,7 +697,7 @@ def _render_downloads_tab(analysis: InventoryAnalysis | None) -> None:
                 mime="text/csv",
                 key="btn_dl_reorder_csv",
                 disabled=not has_reorder,
-                use_container_width=True,
+                width="stretch",
             )
             if not has_reorder:
                 st.caption("Load inventory data with flagged items to enable CSV export.")
@@ -726,7 +726,7 @@ def _render_downloads_tab(analysis: InventoryAnalysis | None) -> None:
                 mime="application/json",
                 key="btn_dl_emails_json",
                 disabled=not has_emails,
-                use_container_width=True,
+                width="stretch",
             )
             if not has_emails:
                 st.caption("Generate AI or template emails first to enable JSON export.")
@@ -748,7 +748,7 @@ def _render_downloads_tab(analysis: InventoryAnalysis | None) -> None:
                 mime="text/plain",
                 key="btn_dl_emails_txt",
                 disabled=not has_emails,
-                use_container_width=True,
+                width="stretch",
             )
             if not has_emails:
                 st.caption("Generate AI or template emails first to enable TXT export.")

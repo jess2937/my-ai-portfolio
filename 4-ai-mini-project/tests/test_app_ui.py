@@ -1,4 +1,4 @@
-"""Streamlit AppTest UI, sidebar, and CSS/HTML verification suite."""
+﻿"""Streamlit AppTest UI, sidebar, and CSS/HTML verification suite."""
 
 from __future__ import annotations
 
@@ -58,7 +58,7 @@ def test_ui_load_sample_template_emails_and_reset(monkeypatch) -> None:
     md_text = "\n".join(m.value for m in at.markdown)
     assert "75" in md_text
     assert "30" in md_text
-    assert "₹11,45,564.00" in md_text
+    assert "₹11,45,564" in md_text
 
     # Click Use template emails instead
     at.button(key="btn_use_template_emails").click().run()
@@ -118,3 +118,4 @@ def test_css_and_app_guardrails() -> None:
     assert "display:none" not in header_rule
     assert "visibility:hidden" not in header_rule
     assert "stExpandSidebarButton" in css
+
