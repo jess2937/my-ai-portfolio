@@ -1,7 +1,7 @@
 ﻿# AI Portfolio
 
 **Name:** Jesinda Rachel R
-**Course / Batch:** T.I.M.E. Generative AI Module, Batch: [add batch]
+**Course / Batch:** T.I.M.E. Generative AI Module, Batch: [AJDS]
 **GitHub:** jess2937
 
 ## About this portfolio
