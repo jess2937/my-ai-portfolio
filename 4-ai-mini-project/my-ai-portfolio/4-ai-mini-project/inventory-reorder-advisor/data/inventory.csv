@@ -1,0 +1,76 @@
+sku,product_name,supplier,stock_on_hand,avg_daily_sales,lead_time_days,unit_cost
+SKU-1001,Wireless Optical Mouse M220,Apex Electronics Pvt Ltd,12,6.5,5,649.00
+SKU-1002,USB-C 65W Fast Charger,Apex Electronics Pvt Ltd,8,5.0,6,1299.00
+SKU-1003,Mechanical Gaming Keyboard RGB,Apex Electronics Pvt Ltd,25,3.2,7,2450.00
+SKU-1004,27-inch IPS LED Monitor,Apex Electronics Pvt Ltd,4,1.5,10,14500.00
+SKU-1005,HDMI 2.1 Braided Cable 2m,Apex Electronics Pvt Ltd,65,4.0,4,380.00
+SKU-1006,Bluetooth Noise Cancelling Headset,Apex Electronics Pvt Ltd,14,2.8,7,3200.00
+SKU-1007,1TB NVMe M.2 SSD Drive,Apex Electronics Pvt Ltd,30,2.5,8,5400.00
+SKU-1008,Laptop Cooling Pad Dual Fan,Apex Electronics Pvt Ltd,42,2.0,5,890.00
+SKU-1009,1080p Full HD Webcam,Apex Electronics Pvt Ltd,0,2.2,6,1850.00
+SKU-1010,USB 3.0 4-Port Hub Aluminum,Apex Electronics Pvt Ltd,55,3.0,4,520.00
+SKU-1011,Surge Protector 6-Socket Spike Guard,Apex Electronics Pvt Ltd,18,3.5,5,740.00
+SKU-1012,Ergonomic Vertical Mouse Pro,Apex Electronics Pvt Ltd,19,0.0,6,1450.00
+SKU-1013,Portable SSD 500GB Rugged,Apex Electronics Pvt Ltd,22,1.8,7,4100.00
+SKU-1014,A4 Copier Paper 75GSM (500 Sheets),Bharat Office Supplies,45,18.0,4,265.00
+SKU-1015,Ballpoint Pen Blue (Box of 50),Bharat Office Supplies,30,8.0,3,210.00
+SKU-1016,Heavy Duty Stapler HD-45,Bharat Office Supplies,60,2.5,4,340.00
+SKU-1017,Whiteboard Marker Assorted (Pack of 4),Bharat Office Supplies,16,6.0,4,125.00
+SKU-1018,Spiral Ruled Notebook A4 200 Pages,Bharat Office Supplies,95,7.5,5,95.00
+SKU-1019,Lever Arch Box File Foolscap,Bharat Office Supplies,28,5.0,5,165.00
+SKU-1020,Sticky Notes 3x3 Neon (12 Pads),Bharat Office Supplies,110,4.5,3,180.00
+SKU-1021,Thermal Receipt Paper Roll 80mm,Bharat Office Supplies,20,12.0,4,68.00
+SKU-1022,Lamination Pouches A4 125 Micron (100s),Bharat Office Supplies,36,2.0,5,480.00
+SKU-1023,Desk Organizer Mesh 6-Compartment,Bharat Office Supplies,48,1.5,4,420.00
+SKU-1024,Correction Tape Roller 5mm (Pack of 5),Bharat Office Supplies,14,3.5,4,140.00
+SKU-1025,ID Card Lanyard & Holder (Pack of 25),Bharat Office Supplies,80,2.0,5,310.00
+SKU-1026,Basmati Rice Classic 5kg Bag,Deccan FMCG Distributors,24,9.0,5,540.00
+SKU-1027,Cold Pressed Sunflower Oil 1L,Deccan FMCG Distributors,40,14.0,4,168.00
+SKU-1028,Toor Dal Unpolished 1kg Pack,Deccan FMCG Distributors,75,11.0,4,155.00
+SKU-1029,Assam CTC Leaf Tea 500g,Deccan FMCG Distributors,18,6.5,5,245.00
+SKU-1030,Filter Coffee Powder 250g,Deccan FMCG Distributors,52,4.0,5,190.00
+SKU-1031,Whole Wheat Atta 10kg Bag,Deccan FMCG Distributors,15,8.0,4,425.00
+SKU-1032,Iodized Crystal Salt 1kg,Deccan FMCG Distributors,160,12.0,3,26.00
+SKU-1033,Turmeric Powder Agmark 200g,Deccan FMCG Distributors,90,5.5,4,72.00
+SKU-1034,Dishwash Liquid Gel 750ml,Deccan FMCG Distributors,22,7.0,5,165.00
+SKU-1035,Liquid Laundry Detergent 1L,Deccan FMCG Distributors,64,4.5,5,230.00
+SKU-1036,Hand Sanitizer Gel 500ml Pump,Deccan FMCG Distributors,35,0.0,4,145.00
+SKU-1037,Almonds California Raw 500g,Deccan FMCG Distributors,10,3.2,6,460.00
+SKU-1038,Green Tea Bags Honey Lemon (25s),Deccan FMCG Distributors,44,3.0,4,150.00
+SKU-1039,Corrugated Shipping Box 12x10x8 in,Kaveri Packaging Co,80,35.0,5,32.00
+SKU-1040,BOPP Packing Tape Transparent 48mm,Kaveri Packaging Co,45,18.0,4,48.00
+SKU-1041,Bubble Wrap Roll 1m x 50m,Kaveri Packaging Co,6,2.5,6,780.00
+SKU-1042,Stretch Cling Film Wrap 500mm,Kaveri Packaging Co,32,3.0,5,410.00
+SKU-1043,Kraft Paper Courier Bag 10x14 in (50s),Kaveri Packaging Co,25,6.0,5,295.00
+SKU-1044,Thermal Barcode Labels 4x6 in (500s),Kaveri Packaging Co,14,5.5,4,320.00
+SKU-1045,Tamper Evident Poly Mailer 12x16 in (100s),Kaveri Packaging Co,58,4.0,5,520.00
+SKU-1046,Strapping Roll PP 12mm (10kg),Kaveri Packaging Co,19,1.5,6,1150.00
+SKU-1047,Edge Protector Cardboard Corner 1m,Kaveri Packaging Co,140,10.0,4,24.00
+SKU-1048,Silica Gel Desiccant Pouches 5g (200s),Kaveri Packaging Co,70,3.5,5,260.00
+SKU-1049,Air Pillow Void Fill Roll 200m,Kaveri Packaging Co,9,2.0,7,1420.00
+SKU-1050,Stainless Steel Electric Kettle 1.5L,Narmada Home Appliances,10,3.0,6,995.00
+SKU-1051,Dry Iron 1000W Non-Stick Soleplate,Narmada Home Appliances,28,2.5,5,720.00
+SKU-1052,Mixer Grinder 750W 3-Jar Set,Narmada Home Appliances,5,1.8,8,2890.00
+SKU-1053,Induction Cooktop 2000W Touch Panel,Narmada Home Appliances,16,2.0,7,2150.00
+SKU-1054,BLDC Ceiling Fan 1200mm Remote,Narmada Home Appliances,12,2.4,7,3100.00
+SKU-1055,LED Bulb 9W Cool Daylight (Pack of 4),Narmada Home Appliances,85,9.0,4,280.00
+SKU-1056,Instant Water Geyser 3L 3000W,Narmada Home Appliances,7,1.2,9,3450.00
+SKU-1057,Table Fan High Speed 400mm,Narmada Home Appliances,24,1.6,6,1650.00
+SKU-1058,Sandwich Toaster Grill 800W,Narmada Home Appliances,31,1.5,5,1120.00
+SKU-1059,Extension Cord 5m Heavy Duty,Narmada Home Appliances,46,3.2,4,460.00
+SKU-1060,Room Heater Quartz 800W,Narmada Home Appliances,18,1.0,6,1250.00
+SKU-1061,Cordless Electric Screwdriver 3.6V,Vindhya Hardware & Tools,9,2.2,7,1380.00
+SKU-1062,Digital Vernier Caliper 150mm,Vindhya Hardware & Tools,21,1.5,6,1150.00
+SKU-1063,Claw Hammer Fiberglass Handle 500g,Vindhya Hardware & Tools,40,2.5,5,340.00
+SKU-1064,Combination Plier Insulated 8-inch,Vindhya Hardware & Tools,15,3.5,5,275.00
+SKU-1065,Measuring Tape Steel 5m x 19mm,Vindhya Hardware & Tools,62,4.0,4,160.00
+SKU-1066,HSS Twist Drill Bit Set (13 Pieces),Vindhya Hardware & Tools,11,2.8,6,490.00
+SKU-1067,Adjustable Wrench Chrome Vanadium 10-inch,Vindhya Hardware & Tools,35,2.0,5,390.00
+SKU-1068,Safety Goggles Anti-Fog Clear Lens,Vindhya Hardware & Tools,90,6.0,4,110.00
+SKU-1069,Nitrile Coated Work Gloves (Pair),Vindhya Hardware & Tools,24,8.0,5,95.00
+SKU-1070,Soldering Iron 35W Ceramic Element,Vindhya Hardware & Tools,29,2.2,5,360.00
+SKU-1071,Digital Multimeter Auto-Ranging,Vindhya Hardware & Tools,8,2.0,7,920.00
+SKU-1072,Allen Key Hex Wrench Set (9 Pieces),Vindhya Hardware & Tools,50,2.5,4,240.00
+SKU-1073,Heavy Duty Padlock Brass 50mm,Vindhya Hardware & Tools,14,3.0,5,310.00
+SKU-1074,PTFE Thread Seal Tape 12mm (Pack of 10),Vindhya Hardware & Tools,120,7.5,3,130.00
+SKU-1075,Spirit Level Magnetic 300mm,Vindhya Hardware & Tools,17,1.4,6,410.00

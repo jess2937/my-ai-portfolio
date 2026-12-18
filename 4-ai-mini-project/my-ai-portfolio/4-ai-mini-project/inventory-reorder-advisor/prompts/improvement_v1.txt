@@ -1,0 +1,6 @@
+Write a professional purchase request email to {supplier_name} to reorder the following low-stock products.
+
+Products:
+{items_summary}
+
+Return valid JSON only with keys: "supplier", "subject", "body".
